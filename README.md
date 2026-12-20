@@ -252,7 +252,7 @@ GNU General Public License, version 3 (GPL-v3). See `LICENSE`.
 Christophe Marcel Trouillefou  
 Lycée Blaise Pascal, Lubumbashi, République démocratique du Congo  
 Email: christophe.trouillefou@gmail.com  
-GitHub: https://github.com/ctrouillefou/tecp
+GitHub: https://github.com/ctrouillefou/tecp_trajectory_C_mode_B
 
 ## Acknowledgements
 
