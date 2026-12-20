@@ -1,0 +1,27 @@
+{
+  "creators": [
+    {
+      "name": "Trouillefou, Christophe Marcel",
+      "affiliation": "Lycée Blaise Pascal, Lubumbashi, Democratic Republic of the Congo"
+    }
+  ],
+  "title": "TECP Trajectory C (mode B) — Phosphorus-stress-activated cooperation increases plant biomass: companion code, parameters and simulation outputs",
+  "description": "Companion code, parameter files and simulation outputs for the manuscript 'Carbon-budget dynamics of a closed ecological reactor model. III. Phosphorus-stress-activated cooperation increases plant biomass (TECP Trajectory C, mode B)'. Contents: the TECP V10.5d Python/FiPy engine (runner_v10_5d.py, biology.py with the corrected ratio-form stress law, equations_v10_5d.py, phosphorus_v10_5d.py, config.py, build_masks.py, load_params_v10_5d.py), the frozen parameter files, the run and validation scripts (2x2 design, causal ablation, one-factor sensitivity sweeps, Hill-exponent sweep, dt=180 s and 12^3 robustness checks, activation and stability batteries, D4a/D4b/D5 controls), the post-hoc analysis scripts (six-channel decomposition, mode-B carbon-balance audit), the figure scripts, and the run outputs. Environment: Python 3.10.12, FiPy 4.0.3, NumPy 2.2.6. License: GPL-3.0.",
+  "license": {"id": "GPL-3.0"},
+  "access_right": "open",
+  "upload_type": "software",
+  "keywords": [
+    "closed ecological system",
+    "phosphorus limitation",
+    "plant-fungus cooperation",
+    "stress signalling",
+    "life support",
+    "reaction-diffusion model",
+    "FiPy"
+  ],
+  "related_identifiers": [
+    {"relation": "isSupplementTo", "identifier": "https://doi.org/10.21203/rs.3.rs-11919329/v1", "resource_type": "publication-preprint"},
+    {"relation": "isSupplementTo", "identifier": "https://doi.org/10.21203/rs.3.rs-11909098/v1", "resource_type": "publication-preprint"}
+  ]
+}
+

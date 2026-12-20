@@ -1,0 +1,37 @@
+nohup: ignoring input
+[params] Y_B on disk = 1.0 -> forced to 1.0
+[params] mode         = 'C'
+[params] Pmax         = 5.555556e-06  (base×2)
+[params] transpiration= 5.000000e-06  (uptake×0.9)
+[params] evap         = 2.777778e-08  (json÷10)
+[12^3] dx = 0.070833 m, domaine = 0.8500 m
+
+=== C1 à 12^3 ===
+[runner] mode='C' extensions=True stress_law='A'coop_on=True transfer_on=True
+[EXT] 0/7200 CO2=4.087e-04 bio=0.0225 P_i=9.103e-06
+[EXT] 1000/7200 CO2=3.932e-03 bio=0.0191 P_i=3.299e-05
+[EXT] 2000/7200 CO2=5.943e-03 bio=0.0169 P_i=5.088e-05
+[EXT] 3000/7200 CO2=7.498e-03 bio=0.0154 P_i=6.862e-05
+[EXT] 4000/7200 CO2=8.748e-03 bio=0.0143 P_i=8.623e-05
+[EXT] 5000/7200 CO2=9.765e-03 bio=0.0136 P_i=1.037e-04
+[EXT] 6000/7200 CO2=1.059e-02 bio=0.0131 P_i=1.211e-04
+[EXT] 7000/7200 CO2=1.125e-02 bio=0.0129 P_i=1.383e-04
+[A2-OK]   min(P_plant) = 1.243e-16
+  bio_ratio=0.5706  CO2(30j)=1.1349e-02  t05=None
+
+=== B1 à 12^3 ===
+[runner] mode='B' extensions=True stress_law='Hill'coop_on=True transfer_on=True
+[EXT] 0/7200 CO2=4.087e-04 bio=0.0225 P_i=9.103e-06
+[EXT] 1000/7200 CO2=3.936e-03 bio=0.0191 P_i=3.299e-05
+[EXT] 2000/7200 CO2=5.974e-03 bio=0.0172 P_i=5.092e-05
+[EXT] 3000/7200 CO2=7.600e-03 bio=0.0159 P_i=6.872e-05
+[EXT] 4000/7200 CO2=8.964e-03 bio=0.0152 P_i=8.645e-05
+[EXT] 5000/7200 CO2=1.013e-02 bio=0.0148 P_i=1.041e-04
+[EXT] 6000/7200 CO2=1.113e-02 bio=0.0145 P_i=1.217e-04
+[EXT] 7000/7200 CO2=1.197e-02 bio=0.0144 P_i=1.392e-04
+[A2-OK]   min(P_plant) = 1.243e-16
+  bio_ratio=0.6405  CO2(30j)=1.2101e-02  t05=260.8799603885783
+C1 12^3 vs 17^3 : bio_ratio +1.77 %  CO2 +1.05 %  t05 None
+B1 12^3 vs 17^3 : bio_ratio +1.83 %  CO2 +1.14 %  t05 -3.0779725932068684
+
+VERDICT (bio_ratio) : PASS — max |d| = 1.83 %

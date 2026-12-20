@@ -1,0 +1,112 @@
+nohup: ignoring input
+[params] Y_B on disk = 1.0 -> forced to 1.0
+[params] mode         = 'C'
+[params] Pmax         = 5.555556e-06  (base×2)
+[params] transpiration= 5.000000e-06  (uptake×0.9)
+[params] evap         = 2.777778e-08  (json÷10)
+
+=== gamma_x0.50 : mode=B gamma=0.001 ===
+[runner] mode='B' extensions=True stress_law='Hill'coop_on=True transfer_on=True
+[EXT] 0/7200 CO2=4.086e-04 bio=0.0223 P_i=8.963e-06
+[EXT] 1000/7200 CO2=3.875e-03 bio=0.0190 P_i=3.217e-05
+[EXT] 2000/7200 CO2=5.864e-03 bio=0.0168 P_i=4.954e-05
+[EXT] 3000/7200 CO2=7.425e-03 bio=0.0155 P_i=6.679e-05
+[EXT] 4000/7200 CO2=8.701e-03 bio=0.0145 P_i=8.398e-05
+[EXT] 5000/7200 CO2=9.760e-03 bio=0.0139 P_i=1.011e-04
+[EXT] 6000/7200 CO2=1.063e-02 bio=0.0136 P_i=1.182e-04
+[EXT] 7000/7200 CO2=1.134e-02 bio=0.0134 P_i=1.352e-04
+[A2-OK]   min(P_plant) = 2.382e-20
+  bio_ratio=0.5969  sigma_P(30j)=0.1065
+
+=== gamma_x2.00 : mode=B gamma=0.004 ===
+[runner] mode='B' extensions=True stress_law='Hill'coop_on=True transfer_on=True
+[EXT] 0/7200 CO2=4.086e-04 bio=0.0223 P_i=8.963e-06
+[EXT] 1000/7200 CO2=3.879e-03 bio=0.0190 P_i=3.217e-05
+[EXT] 2000/7200 CO2=5.913e-03 bio=0.0173 P_i=4.953e-05
+[EXT] 3000/7200 CO2=7.602e-03 bio=0.0164 P_i=6.676e-05
+[EXT] 4000/7200 CO2=9.115e-03 bio=0.0160 P_i=8.391e-05
+[EXT] 5000/7200 CO2=1.053e-02 bio=0.0159 P_i=1.010e-04
+[EXT] 6000/7200 CO2=1.186e-02 bio=0.0161 P_i=1.180e-04
+[EXT] 7000/7200 CO2=1.312e-02 bio=0.0162 P_i=1.349e-04
+[A2-OK]   min(P_plant) = 2.382e-20
+  bio_ratio=0.7276  sigma_P(30j)=0.1079
+
+=== Kcrit_x0.50 : mode=B kcrit=0.000155 ===
+[runner] mode='B' extensions=True stress_law='Hill'coop_on=True transfer_on=True
+[EXT] 0/7200 CO2=4.086e-04 bio=0.0223 P_i=8.963e-06
+[EXT] 1000/7200 CO2=3.876e-03 bio=0.0190 P_i=3.217e-05
+[EXT] 2000/7200 CO2=5.877e-03 bio=0.0169 P_i=4.954e-05
+[EXT] 3000/7200 CO2=7.463e-03 bio=0.0156 P_i=6.677e-05
+[EXT] 4000/7200 CO2=8.768e-03 bio=0.0146 P_i=8.391e-05
+[EXT] 5000/7200 CO2=9.851e-03 bio=0.0139 P_i=1.010e-04
+[EXT] 6000/7200 CO2=1.074e-02 bio=0.0134 P_i=1.179e-04
+[EXT] 7000/7200 CO2=1.146e-02 bio=0.0131 P_i=1.348e-04
+[A2-OK]   min(P_plant) = 2.382e-20
+  bio_ratio=0.5841  sigma_P(30j)=0.0019
+
+=== Kcrit_x2.00 : mode=B kcrit=0.00062 ===
+[runner] mode='B' extensions=True stress_law='Hill'coop_on=True transfer_on=True
+[EXT] 0/7200 CO2=4.086e-04 bio=0.0223 P_i=8.963e-06
+[EXT] 1000/7200 CO2=3.876e-03 bio=0.0190 P_i=3.217e-05
+[EXT] 2000/7200 CO2=5.880e-03 bio=0.0170 P_i=4.954e-05
+[EXT] 3000/7200 CO2=7.482e-03 bio=0.0157 P_i=6.678e-05
+[EXT] 4000/7200 CO2=8.832e-03 bio=0.0150 P_i=8.396e-05
+[EXT] 5000/7200 CO2=9.998e-03 bio=0.0146 P_i=1.011e-04
+[EXT] 6000/7200 CO2=1.101e-02 bio=0.0144 P_i=1.181e-04
+[EXT] 7000/7200 CO2=1.190e-02 bio=0.0144 P_i=1.352e-04
+[A2-OK]   min(P_plant) = 2.382e-20
+  bio_ratio=0.6430  sigma_P(30j)=0.8840
+
+=== Pi0_severe_B1 : mode=B pi0=1e-05 ===
+[runner] mode='B' extensions=True stress_law='Hill'coop_on=True transfer_on=True
+[EXT] 0/7200 CO2=4.086e-04 bio=0.0223 P_i=2.932e-06
+[EXT] 1000/7200 CO2=3.981e-03 bio=0.0189 P_i=2.618e-05
+[EXT] 2000/7200 CO2=6.080e-03 bio=0.0168 P_i=4.356e-05
+[EXT] 3000/7200 CO2=7.767e-03 bio=0.0155 P_i=6.081e-05
+[EXT] 4000/7200 CO2=9.195e-03 bio=0.0147 P_i=7.798e-05
+[EXT] 5000/7200 CO2=1.043e-02 bio=0.0142 P_i=9.509e-05
+[EXT] 6000/7200 CO2=1.152e-02 bio=0.0139 P_i=1.121e-04
+[EXT] 7000/7200 CO2=1.245e-02 bio=0.0138 P_i=1.291e-04
+[A2-OK]   min(P_plant) = 2.383e-20
+  bio_ratio=0.6163  sigma_P(30j)=0.1332
+
+=== Pi0_severe_C1 : mode=C pi0=1e-05 ===
+[runner] mode='C' extensions=True stress_law='A'coop_on=True transfer_on=True
+[EXT] 0/7200 CO2=4.086e-04 bio=0.0223 P_i=2.932e-06
+[EXT] 1000/7200 CO2=3.978e-03 bio=0.0188 P_i=2.618e-05
+[EXT] 2000/7200 CO2=6.050e-03 bio=0.0165 P_i=4.352e-05
+[EXT] 3000/7200 CO2=7.668e-03 bio=0.0150 P_i=6.071e-05
+[EXT] 4000/7200 CO2=8.985e-03 bio=0.0138 P_i=7.777e-05
+[EXT] 5000/7200 CO2=1.007e-02 bio=0.0131 P_i=9.471e-05
+[EXT] 6000/7200 CO2=1.098e-02 bio=0.0125 P_i=1.115e-04
+[EXT] 7000/7200 CO2=1.172e-02 bio=0.0122 P_i=1.282e-04
+[A2-OK]   min(P_plant) = 2.383e-20
+  bio_ratio=0.5451  sigma_P(30j)=0.0000
+
+=== Pi0_mild_B1 : mode=B pi0=0.0001 ===
+[runner] mode='B' extensions=True stress_law='Hill'coop_on=True transfer_on=True
+[EXT] 0/7200 CO2=4.084e-04 bio=0.0223 P_i=2.878e-05
+[EXT] 1000/7200 CO2=3.582e-03 bio=0.0193 P_i=5.194e-05
+[EXT] 2000/7200 CO2=5.311e-03 bio=0.0175 P_i=6.930e-05
+[EXT] 3000/7200 CO2=6.658e-03 bio=0.0163 P_i=8.654e-05
+[EXT] 4000/7200 CO2=7.757e-03 bio=0.0156 P_i=1.037e-04
+[EXT] 5000/7200 CO2=8.660e-03 bio=0.0152 P_i=1.208e-04
+[EXT] 6000/7200 CO2=9.389e-03 bio=0.0149 P_i=1.378e-04
+[EXT] 7000/7200 CO2=9.949e-03 bio=0.0148 P_i=1.547e-04
+[A2-OK]   min(P_plant) = 2.379e-20
+  bio_ratio=0.6608  sigma_P(30j)=0.0530
+
+=== Pi0_mild_C1 : mode=C pi0=0.0001 ===
+[runner] mode='C' extensions=True stress_law='A'coop_on=True transfer_on=True
+[EXT] 0/7200 CO2=4.084e-04 bio=0.0223 P_i=2.878e-05
+[EXT] 1000/7200 CO2=3.579e-03 bio=0.0192 P_i=5.194e-05
+[EXT] 2000/7200 CO2=5.281e-03 bio=0.0172 P_i=6.927e-05
+[EXT] 3000/7200 CO2=6.564e-03 bio=0.0158 P_i=8.645e-05
+[EXT] 4000/7200 CO2=7.564e-03 bio=0.0149 P_i=1.035e-04
+[EXT] 5000/7200 CO2=8.344e-03 bio=0.0142 P_i=1.204e-04
+[EXT] 6000/7200 CO2=8.941e-03 bio=0.0138 P_i=1.373e-04
+[EXT] 7000/7200 CO2=9.374e-03 bio=0.0136 P_i=1.540e-04
+[A2-OK]   min(P_plant) = 2.379e-20
+  bio_ratio=0.6070  sigma_P(30j)=0.0000
+Pi0_severe: gain B1/C1 = 1.1307
+Pi0_mild: gain B1/C1 = 1.0886

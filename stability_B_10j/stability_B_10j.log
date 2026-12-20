@@ -1,0 +1,30 @@
+nohup: ignoring input
+[params] Y_B on disk = 1.0 -> forced to 1.0
+[params] mode         = 'C'
+[params] Pmax         = 5.555556e-06  (base×2)
+[params] transpiration= 5.000000e-06  (uptake×0.9)
+[params] evap         = 2.777778e-08  (json÷10)
+=== Stability B 10j (mode B, deficiency) ===
+[runner] mode='B' extensions=True stress_law='Hill'
+[EXT] 0/2400 CO2=4.095e-04 bio=0.0223 P_i=8.963e-06
+[EXT] 1000/2400 CO2=5.338e-03 bio=0.0176 P_i=3.217e-05
+[EXT] 2000/2400 CO2=8.451e-03 bio=0.0148 P_i=4.954e-05
+[A2-OK]   min(P_plant) = 4.954e-25
+Traceback (most recent call last):
+  File "/home/olfa_mabrouk_pro/ds7/V10_5d/ds100/test_stability_B_10j.py", line 87, in <module>
+    main()
+  File "/home/olfa_mabrouk_pro/ds7/V10_5d/ds100/test_stability_B_10j.py", line 74, in main
+    json.dump(r, f, indent=2)
+  File "/usr/lib/python3.10/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "/usr/lib/python3.10/json/encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.10/json/encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "/usr/lib/python3.10/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type bool is not JSON serializable

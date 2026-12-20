@@ -1,0 +1,39 @@
+nohup: ignoring input
+[params] Y_B on disk = 1.0 -> forced to 1.0
+[params] mode         = 'C'
+[params] Pmax         = 5.555556e-06  (base×2)
+[params] transpiration= 5.000000e-06  (uptake×0.9)
+[params] evap         = 2.777778e-08  (json÷10)
+
+=== C1 re-run (logging masque) ===
+[runner] mode='C' extensions=True stress_law='A'coop_on=True transfer_on=True
+[EXT] 0/7200 CO2=4.086e-04 bio=0.0223 P_i=8.963e-06
+[EXT] 1000/7200 CO2=3.873e-03 bio=0.0189 P_i=3.216e-05
+[EXT] 2000/7200 CO2=5.850e-03 bio=0.0167 P_i=4.950e-05
+[EXT] 3000/7200 CO2=7.383e-03 bio=0.0152 P_i=6.668e-05
+[EXT] 4000/7200 CO2=8.620e-03 bio=0.0141 P_i=8.375e-05
+[EXT] 5000/7200 CO2=9.632e-03 bio=0.0134 P_i=1.007e-04
+[EXT] 6000/7200 CO2=1.046e-02 bio=0.0129 P_i=1.175e-04
+[EXT] 7000/7200 CO2=1.113e-02 bio=0.0126 P_i=1.342e-04
+[A2-OK]   min(P_plant) = 2.382e-20
+
+=== B1 re-run (logging masque) ===
+[runner] mode='B' extensions=True stress_law='Hill'coop_on=True transfer_on=True
+[EXT] 0/7200 CO2=4.086e-04 bio=0.0223 P_i=8.963e-06
+[EXT] 1000/7200 CO2=3.876e-03 bio=0.0190 P_i=3.217e-05
+[EXT] 2000/7200 CO2=5.880e-03 bio=0.0170 P_i=4.954e-05
+[EXT] 3000/7200 CO2=7.481e-03 bio=0.0157 P_i=6.678e-05
+[EXT] 4000/7200 CO2=8.829e-03 bio=0.0150 P_i=8.396e-05
+[EXT] 5000/7200 CO2=9.987e-03 bio=0.0145 P_i=1.011e-04
+[EXT] 6000/7200 CO2=1.098e-02 bio=0.0142 P_i=1.181e-04
+[EXT] 7000/7200 CO2=1.183e-02 bio=0.0141 P_i=1.351e-04
+[A2-OK]   min(P_plant) = 2.382e-20
+
+--- Bit-identity vs archive ---
+C1: biomass=0.000e+00, CO2=0.000e+00, P_i=0.000e+00, sigma_P=0.000e+00
+B1: biomass=7.356e-11, CO2=8.962e-11, P_i=7.240e-12, sigma_P=1.127e-09
+
+--- Contrefactuel sigma_P ---
+sigma_cf(0)  = 0.999999   sigma_B1(0)  = 0.999999
+sigma_cf(30j)= 0.1109   sigma_B1(30j)= 0.1069
+t(sigma=0.5) cf = 268.8 h   B1 = 269.2 h   delta = 0.02 j

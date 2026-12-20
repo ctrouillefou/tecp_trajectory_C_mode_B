@@ -1,0 +1,49 @@
+nohup: ignoring input
+[params] Y_B on disk = 1.0 -> forced to 1.0
+[params] mode         = 'C'
+[params] Pmax         = 5.555556e-06  (base×2)
+[params] transpiration= 5.000000e-06  (uptake×0.9)
+[params] evap         = 2.777778e-08  (json÷10)
+
+=== C1_dt180  mode=C  dt=180 ===
+[runner] mode='C' extensions=True stress_law='A'
+[EXT] 0/14400 CO2=4.043e-04 bio=0.0224 P_i=8.933e-06
+[EXT] 1000/14400 CO2=2.575e-03 bio=0.0204 P_i=2.304e-05
+[EXT] 2000/14400 CO2=3.870e-03 bio=0.0189 P_i=3.215e-05
+[EXT] 3000/14400 CO2=4.930e-03 bio=0.0177 P_i=4.085e-05
+[EXT] 4000/14400 CO2=5.847e-03 bio=0.0167 P_i=4.949e-05
+[EXT] 5000/14400 CO2=6.657e-03 bio=0.0159 P_i=5.810e-05
+[EXT] 6000/14400 CO2=7.381e-03 bio=0.0152 P_i=6.668e-05
+[EXT] 7000/14400 CO2=8.031e-03 bio=0.0146 P_i=7.522e-05
+[EXT] 8000/14400 CO2=8.618e-03 bio=0.0141 P_i=8.374e-05
+[EXT] 9000/14400 CO2=9.149e-03 bio=0.0137 P_i=9.222e-05
+[EXT] 10000/14400 CO2=9.630e-03 bio=0.0134 P_i=1.007e-04
+[EXT] 11000/14400 CO2=1.007e-02 bio=0.0131 P_i=1.091e-04
+[EXT] 12000/14400 CO2=1.046e-02 bio=0.0129 P_i=1.175e-04
+[EXT] 13000/14400 CO2=1.081e-02 bio=0.0127 P_i=1.259e-04
+[EXT] 14000/14400 CO2=1.113e-02 bio=0.0126 P_i=1.342e-04
+[A2-OK]   min(P_plant) = 2.375e-20
+  bio_ratio=0.5605
+
+=== B1_dt180  mode=B  dt=180 ===
+[runner] mode='B' extensions=True stress_law='Hill'
+[EXT] 0/14400 CO2=4.043e-04 bio=0.0224 P_i=8.933e-06
+[EXT] 1000/14400 CO2=2.576e-03 bio=0.0204 P_i=2.304e-05
+[EXT] 2000/14400 CO2=3.873e-03 bio=0.0190 P_i=3.216e-05
+[EXT] 3000/14400 CO2=4.942e-03 bio=0.0179 P_i=4.087e-05
+[EXT] 4000/14400 CO2=5.877e-03 bio=0.0170 P_i=4.953e-05
+[EXT] 5000/14400 CO2=6.716e-03 bio=0.0163 P_i=5.816e-05
+[EXT] 6000/14400 CO2=7.479e-03 bio=0.0157 P_i=6.678e-05
+[EXT] 7000/14400 CO2=8.179e-03 bio=0.0153 P_i=7.537e-05
+[EXT] 8000/14400 CO2=8.827e-03 bio=0.0150 P_i=8.395e-05
+[EXT] 9000/14400 CO2=9.427e-03 bio=0.0147 P_i=9.251e-05
+[EXT] 10000/14400 CO2=9.985e-03 bio=0.0145 P_i=1.011e-04
+[EXT] 11000/14400 CO2=1.050e-02 bio=0.0143 P_i=1.096e-04
+[EXT] 12000/14400 CO2=1.098e-02 bio=0.0142 P_i=1.181e-04
+[EXT] 13000/14400 CO2=1.142e-02 bio=0.0141 P_i=1.266e-04
+[EXT] 14000/14400 CO2=1.183e-02 bio=0.0141 P_i=1.351e-04
+[A2-OK]   min(P_plant) = 2.375e-20
+  bio_ratio=0.6288
+
+B1/C1 @ dt=180 = 1.1218   (ref @ dt=360: 1.122)
+VERDICT: ROBUST

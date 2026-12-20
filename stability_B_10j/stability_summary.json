@@ -1,0 +1,37 @@
+{
+  "checks": {
+    "finite_biomass": true,
+    "finite_S": true,
+    "finite_P_i": true,
+    "finite_P_plant": true,
+    "finite_P_fungus": true,
+    "finite_transfer": true,
+    "finite_sigma_P": true,
+    "S_smooth": true,
+    "bio_smooth": true,
+    "bio_no_crash": true,
+    "S_bounded": true
+  },
+  "overall_pass": true,
+  "bio": {
+    "t0": 0.022347576381869894,
+    "t10j": 0.014025200041265408,
+    "ratio": 0.6275937847400647,
+    "sign_changes_dbio": 0
+  },
+  "S": {
+    "t0": 1.4490377211643667e-05,
+    "t10j": 0.008897592438191802,
+    "max": 0.008897592438191802,
+    "sign_changes_dS": 0
+  },
+  "transfer": {
+    "t0": 9.731627276817864e-21,
+    "t10j": 3.0950203395433147e-12,
+    "max": 3.0950203395433147e-12
+  },
+  "P_fungus": {
+    "t0": 9.73264268850002e-09,
+    "t10j": 7.025883727959248e-06
+  }
+}
