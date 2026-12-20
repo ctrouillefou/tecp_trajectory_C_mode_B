@@ -1,0 +1,32 @@
+
+=== Raw Δbio decomposition (30 days, per scenario) ===
+      scenario |         Δbio |        photo |         resp |         coop | W_dec_direct |       litter |     turnover |      closure
+        C0 |  -1.6867e-02 |   1.1831e-02 |  -1.6366e-02 |   8.5915e-09 |   4.5508e-05 |  -4.2964e-03 |  -8.0825e-03 |     7.02e-07
+        C1 |  -9.8171e-03 |   2.3567e-02 |  -2.1689e-02 |   1.5475e-08 |   4.5282e-03 |  -5.4818e-03 |  -1.0741e-02 |     6.10e-08
+        B0 |  -1.6073e-02 |   1.1810e-02 |  -1.6990e-02 |   1.7072e-03 |   8.9172e-05 |  -4.2955e-03 |  -8.3951e-03 |     7.88e-07
+        B1 |  -8.2922e-03 |   2.3939e-02 |  -2.2705e-02 |   2.6677e-03 |   4.5666e-03 |  -5.5105e-03 |  -1.1250e-02 |     2.84e-07
+
+=== Effect of M0 (C1 − C0) ===
+             delta_bio:     7.0500e-03
+             src_photo:     1.1735e-02
+              src_resp:    -5.3231e-03
+              src_coop:     6.8832e-09
+      src_W_dec_direct:     4.4827e-03
+            src_litter:    -1.1854e-03
+          src_turnover:    -2.6589e-03
+
+  Share of M0 effect: W_dec_direct = +63.6%, photo = +166.5%
+
+=== Effect of Hill (B1 − C1) ===
+             delta_bio:     1.5249e-03
+             src_photo:     3.7245e-04
+              src_resp:    -1.0163e-03
+              src_coop:     2.6677e-03
+      src_W_dec_direct:     3.8357e-05
+            src_litter:    -2.8622e-05
+          src_turnover:    -5.0890e-04
+
+  Share of Hill effect: W_dec_direct = +2.5%, photo = +24.4%, coop = +174.9%
+
+=== TITLE VERDICT ===
+  Y_W·R_dec_direct > 30% of M0 effect → 'organic-matter recycling' mandatory (not 'phosphorus')
