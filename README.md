@@ -238,7 +238,7 @@ GNU General Public License, version 3 (GPL-v3). See `LICENSE`.
   title   = {Carbon-budget dynamics of a closed ecological reactor model. {III}. Phosphorus-stress-activated cooperation increases plant biomass ({TECP} Trajectory C, mode B)},
   author  = {Trouillefou, Christophe Marcel},
   year    = {2026},
-  doi     = {10.5281/zenodo.XXXXXXX}   % placeholder
+  doi     = {10.5281/zenodo.25457072}
 }
 ```
 
